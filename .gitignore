@@ -1,0 +1,6 @@
+# Eclipse
+build/
+*.class
+
+# Ignore large Stanford CoreNLP model
+WebContent/WEB-INF/lib/stanford-corenlp-4.5.10-models.jar
